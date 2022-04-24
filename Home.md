@@ -1,5 +1,6 @@
 # WorldBlocks Official Spigot API.
 To get started using the API, you have to first add it to your project. \
+
 [![](https://jitpack.io/v/Worldblocksnft/WorldBlocksAPI.svg)](https://jitpack.io/#Worldblocksnft/WorldBlocksAPI)
 ```xml
 <repository>
