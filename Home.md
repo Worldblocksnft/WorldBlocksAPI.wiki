@@ -12,6 +12,6 @@ To get started using the API, you have to first add it to your project.
 <dependency>
 	<groupId>com.github.Worldblocksnft</groupId>
 	<artifactId>WorldBlocksAPI</artifactId>
-	<version>1.0</version>
+	<version>1.1</version>
 </dependency>
 ```
