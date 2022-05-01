@@ -1,18 +1,17 @@
-<h3>WorldBlocksAPI contains a simple API for handling BungeeCord interactions.</h3>
+###WorldBlocksAPI contains a simple API for handling BungeeCord interactions.
 <br>
-<p>BungeeCord Methods can be accessed from the BungeeUtil class. The class is marked with the @Utility annotation, all methods are static</p>
-<p>Sending Players to a new server</p>
+BungeeCord Methods can be accessed from the BungeeUtil class. The class is marked with the @Utility annotation, all methods are static
+Sending Players to a new server
 ```java
 BungeeUtil.send(Player player, String serverName);
 ```
-<br>
-<p>Sending Player to a new server (without player object)</p>
+
+Sending Player to a new server (without player object)
 ```java
 BungeeUtil.send(String playerName, String serverName);
 ```
-<br>
-<p>Get the Server Name</p>
+
+Get the Server Name
 ```java
 BungeeUtil.getServer();
-```
-<p>Returns: CompletableFuture<String></p>
+Returns: CompletableFuture<String>
