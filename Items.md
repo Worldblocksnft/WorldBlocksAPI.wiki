@@ -28,3 +28,7 @@ Example:
                 .build();
     }
 ```
+Items can be built to a Bukkit ItemStack
+```java
+ItemStack itemStack = exampleItem.toItemStack();
+```
