@@ -2,11 +2,17 @@
 <br>
 <p>BungeeCord Methods can be accessed from the BungeeUtil class. The class is marked with the @Utility annotation, all methods are static</p>
 <p>Sending Players to a new server</p>
-`BungeeUtil.send(Player player, String serverName);`
+```java
+BungeeUtil.send(Player player, String serverName);
+```
 <br>
 <p>Sending Player to a new server (without player object)</p>
-`BungeeUtil.send(String playerName, String serverName);`
+```java
+BungeeUtil.send(String playerName, String serverName);
+```
 <br>
 <p>Get the Server Name</p>
-`BungeeUtil.getServer();`
+```java
+BungeeUtil.getServer();
+```
 <p>Returns: CompletableFuture<String></p>
