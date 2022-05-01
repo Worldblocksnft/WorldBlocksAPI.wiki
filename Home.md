@@ -15,3 +15,10 @@ To get started using the API, you have to first add it to your project.
 	<version>1.2</version>
 </dependency>
 ```
+<br></br>
+### Pages
+<ul>
+ <li>[Bungee](https://github.com/Worldblocksnft/WorldBlocksAPI/wiki/BungeeCord)</li>
+ <li>[Database](https://github.com/Worldblocksnft/WorldBlocksAPI/wiki/Database-Module)</li>
+ <li>[Items](https://github.com/Worldblocksnft/WorldBlocksAPI/wiki/Items</li>
+</ul>
