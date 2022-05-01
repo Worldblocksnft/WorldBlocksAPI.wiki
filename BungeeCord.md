@@ -3,7 +3,6 @@
 BungeeCord Methods can be accessed from the BungeeUtil class. The class is marked with the @Utility annotation, all methods are static
 
 <br></br>
-
 Sending Players to a new server
 ```java
 BungeeUtil.send(Player player, String serverName);
