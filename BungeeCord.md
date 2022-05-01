@@ -9,5 +9,7 @@
 `BungeeUtil.send(String playerName, String serverName);`
 <br>
 <p>Get the Server Name</p>
+<p>
 `BungeeUtil.getServer();`
+</p>
 <p>Returns: CompleteableFuture<String></p>
