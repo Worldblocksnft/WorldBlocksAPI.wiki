@@ -42,3 +42,4 @@ public enum Config implements Configuration {
     }
 }
 ```
+Objects that are not supported by Yaml as default can extend Serializable to be supported
