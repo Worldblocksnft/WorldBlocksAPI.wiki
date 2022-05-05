@@ -91,7 +91,7 @@ Example:
 
         return build.build();
     }
-
+```
 
 ## Implementation
 It is advised to use the Configuration as an enum, example:
